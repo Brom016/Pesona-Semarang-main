@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wonderful Semarang - Panduan Lengkap Wisata di Semarang</title>
+    
+    <link rel="icon" type="image/png" href="Images/SMGRon.png">
+
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo" onclick="location.href='#home'" style="cursor: pointer">
+                    <h2 class="nav-link">Semarang</h2>
+                    <h5>Variety of culture</h5>
+                </div>
+
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#destinations" class="nav-link">Destinasi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#culture" class="nav-link">Budaya</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#culinary" class="nav-link">Kuliner</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Kontak</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Jelajahi Keindahan Semarang</h1>
+            <p class="hero-subtitle">Destinasi Wisata Semarang</p>
+            <p class="hero-description">Pesona Semarang di setiap Daerahnya</p>
+            <button class="hero-btn">Mulai Petualangan</button>
+        </div>
+        <div class="hero-video">
+            <video autoplay muted loop>
+                <source src="videos/heroSection.mp4" type="video/mp4" />
+            </video>
+        </div>
+    </section>
+
+    <!-- Source Media -->
+    <section class="partner-media">
+        <div class="container">
+            <h3>Source</h3>
+            <div class="partner-logos">
+                <div class="partner-logo">Wikipedia</div>
+                <div class="partner-logo">visitjawatengah</div>
+                <div class="partner-logo">Klook Indonesia</div>
+                <div class="partner-logo">paradisotour</div>
+                <div class="partner-logo">Kompas.com</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Recommendation -->
+    <section class="featured-recommendation">
+        <div class="container">
+            <div class="recommendation-card">
+                <div class="recommendation-content">
+                    <h2>Rekomendasi Liburan Oktober!</h2>
+                    <h3>Candi Gedong Songo</h3>
+                    <p>
+                        Gedong Songo, kompleks candi megah di lereng Gunung Ungaran dengan pesona sejarah, panorama alam indah, serta udara sejuk yang menenangkan jiwa.
+                    </p>
+                    <button class="recommendation-btn">Lihat Detail</button>
+                </div>
+                <div class="recommendation-image">
+                    <img src="https://raw.githubusercontent.com/Brom016/Pesona-Semarang/refs/heads/main/destination/images/GedongSongo.png"
+                        alt="GedongSongo" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Destinations -->
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <h2 class="section-title">Rekomendasi Wisata Populer</h2>
+            <div class="destinations-grid">
+
+                <!-- LawangSewu -->
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://raw.githubusercontent.com/Brom016/Pesona-Semarang/refs/heads/main/destination/images/LawangSewu.png" alt="lawang sewu"/>
+                    </div>
+                    <div class="destination-content">
+                        <h3>Lawang Sewu</h3>
+                        <p>
+                            Jelajah Lawang Sewu, Bangunan Kolonial Megah Sarat Cerita
+                        </p>
+                        <div class="destination-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.6</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- GedongSongo -->
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://raw.githubusercontent.com/Brom016/Pesona-Semarang/refs/heads/main/destination/images/GedongSongo.png"
+                            alt="candi gedong songo" />
+                    </div>
+                    <div class="destination-content">
+                        <h3>Candi Gedong Songo</h3>
+                        <p>Gedong Songo, Perpaduan Candi Bersejarah dan Panorama Alam</p>
+                        <div class="destination-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.6</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- CurugLaweBenowo -->
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://raw.githubusercontent.com/Brom016/Pesona-Semarang/refs/heads/main/destination/images/CurugLaweBenowo.png"
+                            alt="Curug Lawe Benowo" />
+                    </div>
+                    <div class="destination-content">
+                        <h3>Curug Lawe Benowo</h3>
+                        <p>Curug Lawe Benowo, Permata Tersembunyi di Desa Kalisidi</p>
+                        <div class="destination-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.6</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kota Lama -->
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://raw.githubusercontent.com/Brom016/Pesona-Semarang/refs/heads/main/destination/images/KotaLama.png"
+                            alt="kota lama" />
+                    </div>
+                    <div class="destination-content">
+                        <h3>Kota Lama Semarang</h3>
+                        <p>Kota Lama Semarang, wisata heritage ikonik nan estetik</p>
+                        <div class="destination-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.8</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sampookong -->
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://raw.githubusercontent.com/Brom016/Pesona-Semarang/refs/heads/main/destination/images/Sampookong.png"
+                            alt="sampookong" />
+                    </div>
+                    <div class="destination-content">
+                        <h3>Sam Poo Kong</h3>
+                        <p>Sam Poo Kong, jejak sejarah dan budaya Tionghoa Semarang</p>
+                        <div class="destination-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GunungUngaran -->
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://raw.githubusercontent.com/Brom016/Pesona-Semarang/refs/heads/main/destination/images/Gunungungaran0.png"
+                            alt="Gunung Ungaran" />
+                    </div>
+                    <div class="destination-content">
+                        <h3>Gunung Ungaran</h3>
+                        <p>Gunung Ungaran, pesona alam dan jalur pendakian favorit"</p>
+                        <div class="destination-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>4.8</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Culture Section -->
+    <section id="culture" class="culture">
+        <div class="container">
+            <h2 class="section-title">Kekayaan Budaya Semarang</h2>
+            <div class="culture-grid">
+                <div class="culture-card">
+                    <img src="https://raw.githubusercontent.com/Brom016/Pesona-Semarang/refs/heads/main/culture/Dugderan.png"
+                        alt="Dugderan" />
+                    <div class="culture-content">
+                        <h3>Tradisi Dugderan</h3>
+                        <p>Tradisi Dugderan Semarang: Meriah, Unik, Penuh Kebersamaan</p>
+                    </div>
+                </div>
+                <div class="culture-card">
+                    <img src="https://raw.githubusercontent.com/Brom016/Pesona-Semarang/refs/heads/main/culture/Gambang.png"
+                        alt="Batik" />
+                    <div class="culture-content">
+                        <h3>Gambang Semarang</h3>
+                        <p>Gambang Semarang: Seni Musik Tari Khas Bernuansa Jawa</p>
+                    </div>
+                </div>
+                <div class="culture-card">
+                    <img src="https://raw.githubusercontent.com/Brom016/Pesona-Semarang/refs/heads/main/culture/Padusan.png"
+                        alt="Padusan" />
+                    <div class="culture-content">
+                        <h3>Padusan</h3>
+                        <p>Padusan Semarang: Ritual Bersuci Sambut Bulan Ramadan</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Culinary Section -->
+    <section id="culinary" class="culinary">
+        <div class="container">
+            <h2 class="section-title">Keanekaragaman Kuliner</h2>
+            <div class="culinary-grid">
+                <div class="culinary-card">
+                    <img src="https://raw.githubusercontent.com/Brom016/Pesona-Semarang/refs/heads/main/culinary/Lumpia.png"
+                        alt="Lumpia" />
+                    <h3>Lumpia Semarang</h3>
+                    <p>Ikon kuliner kota Semarang berisi rebung, telur, ayam/udang, dibungkus kulit tipis lalu digoreng.</p>
+                </div>
+                <div class="culinary-card">
+                    <img src="https://raw.githubusercontent.com/Brom016/Pesona-Semarang/refs/heads/main/culinary/TahuGimbal.png"
+                        alt="TahuGimbal" />
+                    <h3>Tahu Gimbal</h3>
+                    <p>Hidangan tahu goreng dengan lontong, kol, tauge, telur, udang goreng (gimbal), disiram bumbu kacang manis pedas.</p>
+                </div>
+                <div class="culinary-card">
+                    <img src="https://raw.githubusercontent.com/Brom016/Pesona-Semarang/refs/heads/main/culinary/WingkoBabat.png"
+                        alt="WingkoBabat" />
+                    <h3>Wingko Babat</h3>
+                    <p>Jajanan khas berbahan kelapa parut, ketan, dan gula, biasanya dijual sebagai oleh-oleh di Stasiun Tawang atau Jalan Pandanaran.</p>
+                </div>
+                <div class="culinary-card">
+                    <img src="https://raw.githubusercontent.com/Brom016/Pesona-Semarang/refs/heads/main/culinary/BandengPresto.png"
+                        alt="Bandeng Presto" />
+                    <h3>Bandeng Presto</h3>
+                    <p>Ikan bandeng yang dimasak dengan presto hingga durinya lunak, bisa digoreng atau disajikan dengan sambal.</p>
+                </div>
+                <div class="culinary-card">
+                    <img src="https://raw.githubusercontent.com/Brom016/Pesona-Semarang/refs/heads/main/culinary/NasiAyamSemarang.png"
+                        alt="NasiAyam" />
+                    <h3>Nasi Ayam Semarang</h3>
+                    <p>Mirip nasi liwet, disajikan dengan suwiran ayam, kuah opor, sambal, telur, tahu, dan lauk pendamping.</p>
+                </div>
+                <div class="culinary-card">
+                    <img src="https://raw.githubusercontent.com/Brom016/Pesona-Semarang/refs/heads/main/culinary/EsPuterConglik.png"
+                        alt="EsPuter" />
+                    <h3>Es Puter Cong Lik</h3>
+                    <p>Es krim tradisional khas Semarang dengan rasa kelapa, alpukat, durian, cokelat, hingga kopyor, yang terkenal sejak lama.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Dapatkan Update Terbaru</h2>
+                <p>
+                    Berlangganan untuk mendapatkan informasi destinasi wisata
+                    terbaru
+                </p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Masukkan email Anda" required />
+                    <button type="submit">Berlangganan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Wonderful Semarang</h3>
+                    <p>
+                        Panduan lengkap wisata di Semarang. Jelajahi keindahan Semarang
+                        bersama kami.
+                    </p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Destinasi</h4>
+                    <ul>
+                        <li><a href="destination/GunungUngaran.html">Gunung Ungaran</a></li>
+                        <li><a href="destination/Sampookong.html">Sam Poo Kong</a></li>
+                        <li><a href="destination/GedongSongo.html">Gedong Songo</a></li>
+                        <li><a href="destination/KotaLama.html">Kota Lama</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Informasi</h4>
+                    <ul>
+                        <li><a href="#">Tentang Kami</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Karir</a></li>
+                        <li><a href="#">Press Release</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li>
+                            <i class="fas fa-envelope"></i> info@wonderfulSemarang.co.id
+                        </li>
+                        <li><i class="fas fa-phone"></i> +62 21 1234 5678</li>
+                        <li><i class="fas fa-map-marker-alt"></i>Semarang</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Wonderful Semarang. | Bromo</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
